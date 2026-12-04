@@ -38,6 +38,8 @@ partner Capgemini and supervised by Prof. Yuanzhu Chen. The full write-up is in 
 
 ## Key results
 
+Full project report: [KPI-RAG_Report.pdf](docs/KPI-RAG_Report.pdf)
+
 Detection and classification are measured on five held-out recording sessions (sessions 1, 3, 4,
 13 and 17): 6,312 test windows, of which 300 are true faults. Sources are the committed JSON files
 in [`data/processed/`](data/processed/).
