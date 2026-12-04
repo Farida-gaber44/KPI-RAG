@@ -373,7 +373,7 @@ More detail: [`Data_and_Models/README.md`](Data_and_Models/README.md),
 | Member | Main contributions |
 |---|---|
 | Ahmed Mohamed Al Shobaki (team leader) | Retrieval and its redesign, prompt design, LLM explanation layer and citation validation, Track C, dashboard, deployment, test suite |
-| Farida El Ghabary | Synthetic training data and the Model 2 recipe |
+| Farida El Ghabary | Data pipeline and feature engineering (statistical and FFT); synthetic training data and the Model 2 recipe; final detection and classification pipeline |
 | Raneem Alnaghy | Recording-session reconstruction and the session-level split; false-alarm filter study |
 | Rodina Khallaf | 3GPP Release 19 / O-RAN alignment table; Track B (G-Eval) and Track D (TeleQnA) evaluations |
 
